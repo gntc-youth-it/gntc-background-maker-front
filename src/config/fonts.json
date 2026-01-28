@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Noto Sans KR",
+        "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap",
+        "family": "'Noto Sans KR', sans-serif"
+    },
+    {
+        "name": "Nanum Myeongjo",
+        "url": "https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&display=swap",
+        "family": "'Nanum Myeongjo', serif"
+    },
+    {
+        "name": "개구",
+        "url": "https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap",
+        "family": "'Gaegu', cursive"
+    },
+    {
+        "name": "나눔명조",
+        "url": "https://fonts.googleapis.com/earlyaccess/nanummyeongjo.css",
+        "family": "'Nanum Myeongjo', serif"
+    },
+    {
+        "name": "Age2g",
+        "url": "",
+        "family": "Age2g"
+    },
+    {
+        "name": "Y페어링",
+        "url": "",
+        "family": "YPairing"
+    },
+    {
+        "name": "물마루",
+        "url": "",
+        "family": "Mulmaru"
+    },
+    {
+        "name": "11번가고딕",
+        "url": "",
+        "family": "11StreetGothic"
+    },
+    {
+        "name": "순바탕",
+        "url": "",
+        "family": "Soonbatang"
+    },
+    {
+        "name": "펴진고딕",
+        "url": "",
+        "family": "PyeojinGothic"
+    },
+    {
+        "name": "강원교육새음",
+        "url": "",
+        "family": "GangwonEducationSaeum"
+    },
+    {
+        "name": "온글잎 류뚱",
+        "url": "",
+        "family": "OngleipRyudung"
+    },
+    {
+        "name": "카페24 동동",
+        "url": "",
+        "family": "Cafe24Dongdong"
+    },
+    {
+        "name": "교보문고 손글씨 박서우",
+        "url": "",
+        "family": "KyoboHandwriting2024SeoWooPark"
+    },
+    {
+        "name": "온글잎 김콩해",
+        "url": "",
+        "family": "OngleipKimkonghae"
+    },
+    {
+        "name": "카페24고운밤",
+        "url": "",
+        "family": "Cafe24Gowoonbam"
+    },
+    {
+        "name": "학교안전받아쓰기",
+        "url": "",
+        "family": "SchoolSafeDictation"
+    },
+    {
+        "name": "강원교육현옥샘",
+        "url": "",
+        "family": "GangwonEducationHyunokSam"
+    },
+    {
+        "name": "미생",
+        "url": "",
+        "family": "Microorganism"
+    },
+    {
+        "name": "전남교육유나",
+        "url": "",
+        "family": "JeonnamEducationYuna"
+    },
+    {
+        "name": "온글잎 무궁",
+        "url": "",
+        "family": "OngleipMugung"
+    },
+    {
+        "name": "아름드리꽃나무",
+        "url": "",
+        "family": "AreumdriFlowerTree"
+    },
+    {
+        "name": "엉겅퀴",
+        "url": "",
+        "family": "Eonggeongkwi"
+    },
+    {
+        "name": "온글잎 경영",
+        "url": "",
+        "family": "Ongleip"
+    }
+]

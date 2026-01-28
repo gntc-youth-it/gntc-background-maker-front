@@ -1,0 +1,56 @@
+[
+    {
+        "id": "ch-01",
+        "thumbnail": "/bgs/001.jpeg",
+        "url": "/bgs/001.jpeg",
+        "alt": "Church01"
+    },
+    {
+        "id": "ch-02",
+        "thumbnail": "/bgs/002.jpeg",
+        "url": "/bgs/002.jpeg",
+        "alt": "Church02"
+    },
+    {
+        "id": "ch-03",
+        "thumbnail": "/bgs/003.jpeg",
+        "url": "/bgs/003.jpeg",
+        "alt": "Church03"
+    },
+    {
+        "id": "ch-04",
+        "thumbnail": "/bgs/004.jpeg",
+        "url": "/bgs/004.jpeg",
+        "alt": "Church04"
+    },
+    {
+        "id": "ch-05",
+        "thumbnail": "/bgs/005.jpeg",
+        "url": "/bgs/005.jpeg",
+        "alt": "Church05"
+    },
+    {
+        "id": "ch-06",
+        "thumbnail": "/bgs/006.jpeg",
+        "url": "/bgs/006.jpeg",
+        "alt": "Church06"
+    },
+    {
+        "id": "ch-07",
+        "thumbnail": "/bgs/007.jpeg",
+        "url": "/bgs/007.jpeg",
+        "alt": "Church07"
+    },
+    {
+        "id": "ch-08",
+        "thumbnail": "/bgs/008.jpeg",
+        "url": "/bgs/008.jpeg",
+        "alt": "Church08"
+    },
+    {
+        "id": "ch-10",
+        "thumbnail": "/bgs/010.jpeg",
+        "url": "/bgs/010.jpeg",
+        "alt": "Church10"
+    }
+]
